@@ -1,0 +1,5 @@
+# Plain static site: a single index.html at the repository root, no build step.
+# These settings override the build command and publish directory set in the Netlify UI.
+[build]
+  command = "echo 'Static site - no build step'"
+  publish = "."
